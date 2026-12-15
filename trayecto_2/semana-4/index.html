@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Resumen del trabajo y los entregables de la semana 4 del Trayecto 2 de Algoritmia.">
+  <title>Trayecto 2 · Semana 4 | Algoritmia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body>
+  <header class="encabezado encabezado-semana text-white">
+    <nav class="container navegacion-semanas" aria-label="Navegación por semanas">
+      <a class="navegacion-anterior" href="../semana-3/index.html">Semana anterior</a>
+      <a class="navegacion-centro" href="../index.html">Trayecto 2</a>
+      <span aria-hidden="true"></span>
+    </nav>
+    <div class="container text-center">
+      <h1>Semana 4</h1>
+      <p class="encabezado-subtitulo">Índices de estaciones, recorridos de redes y resolución de retos tipo entrevista.</p>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <section class="mb-5" aria-labelledby="titulo-resumen">
+      <h2 id="titulo-resumen" class="titulo-seccion">Resumen: ¿qué se hizo?</h2>
+      <h3 class="h5">Árboles, grafos y reto integrador con Ruta Paisa</h3>
+      <p>Se creó un planificador para una red de transporte con 20 estaciones. El proyecto parte de un índice en árbol binario de búsqueda, representa las conexiones como grafo y termina integrando rutas, análisis de cierres y ejercicios de entrevista técnica.</p>
+      <ul>
+            <li>Árboles binarios de búsqueda, recorridos inorden, preorden y postorden, consultas por rango y altura.</li>
+            <li>Efecto del orden de inserción: un árbol de búsqueda puede degenerar y tener operaciones O(n).</li>
+            <li>Listas de adyacencia para modelar estaciones y conexiones entre varias líneas.</li>
+            <li>DFS para explorar conectividad y cierres; BFS para encontrar rutas con menos paradas.</li>
+            <li>Set, Map, ventanas deslizantes, detección de ciclos y orden topológico para retos integradores.</li>
+      </ul>
+    </section>
+
+    <section class="mb-5" aria-labelledby="titulo-trabajo">
+      <h2 id="titulo-trabajo" class="titulo-seccion">Trabajo realizado</h2>
+      <div class="tarjeta">
+        <ul class="mb-0">
+            <li>Se construyó un índice de estaciones y se implementaron consultas por código, mínimo, máximo y rango.</li>
+            <li>Se modeló la red como grafo y se analizaron componentes, estaciones críticas y cierres.</li>
+            <li>Se integró un planificador de rutas con BFS, transbordos y estaciones cerradas.</li>
+            <li>Se resolvieron retos de detección de cobros duplicados, hora pico y estaciones más usadas.</li>
+            <li>Se detectó y corrigió un ciclo en las dependencias de mantenimiento, y se preparó la sustentación del proyecto.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="mb-5" aria-labelledby="titulo-entregables">
+      <h2 id="titulo-entregables" class="titulo-seccion">¿Qué se entregó?</h2>
+      <div class="tarjeta">
+        <ul>
+            <li>Planificador Ruta Paisa v1.0 en JavaScript/Node.js con índice BST y grafo de la red.</li>
+            <li>Consultas de ruta, cierres, rangos, estaciones críticas y dependencias de mantenimiento.</li>
+            <li>Retos integradores con pruebas automatizadas y casos normales y borde.</li>
+            <li>README, bitácora técnica y guion de sustentación del proyecto.</li>
+        </ul>
+        <a class="btn btn-primary" href="https://github.com/YersonFranco/ruta-paisa-planificador" target="_blank" rel="noopener noreferrer">Consultar Ruta Paisa en GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie text-center text-white">
+    <p class="mb-0">&copy; 2026 Yerson Franco</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+
+</html>
